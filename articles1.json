@@ -1,5 +1,60 @@
 [
   {
+    "id": "gs-1795780032496-l8hl8",
+    "title": "Atonemo NTS Radio Player ROW",
+    "description": "A lossless quality audio streamer with curated music from NTS Radio built in",
+    "category": "tech",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjOwA9ObDx9h01K-FgAwVMmq4-xggGeExHWmsiWI5ZFg&s=10",
+    "link": "https://shop.nts.live/products/atonemo-nts-radio-player-row",
+    "isProduct": true,
+    "discountCode": "",
+    "publishedAt": "2026-11-27T11:47:12.496Z"
+  },
+  {
+    "id": "gs-1795779409320-dtqjx",
+    "title": "Ikea new  \"Oil Lamp\"",
+    "description": "LED table decoration, battery-operated",
+    "category": "design",
+    "image": "https://www.ikea.com/gb/en/images/products/knoeltang-led-table-decoration-battery-operated-white__1490029_pe1004047_s5.jpg?f=m",
+    "link": "https://www.ikea.com/gb/en/p/knoeltang-led-table-decoration-battery-operated-white-00621636/",
+    "isProduct": true,
+    "discountCode": "",
+    "publishedAt": "2026-11-27T11:36:49.320Z"
+  },
+  {
+    "id": "gs-1795779107936-ylrlt",
+    "title": "CMF Speaker M",
+    "description": "Boosted with a two driver system for deeper bass and sharper vocals",
+    "category": "tech",
+    "image": "https://cdn.sanity.io/images/gtd4w1cq/production/7ccf8309039b2f6ba683a75b1dca1e825bb85774-2000x1500.webp?auto=format&fit=min&w=640&h=480",
+    "link": "https://ro.nothing.tech/products/cmf-speaker-m?Color=Dark+Grey",
+    "isProduct": true,
+    "discountCode": "",
+    "publishedAt": "2026-11-27T11:31:47.936Z"
+  },
+  {
+    "id": "gs-1795778981551-a0yyp",
+    "title": "Tickey - preorder on Kickstarter",
+    "description": "A Customizable Clip-On Color E-Paper Card",
+    "category": "tech",
+    "image": "https://www.eniacelec.com/cdn/shop/t/23/assets/hero-slide-4.jpg?v=117744372737173242121791890088",
+    "link": "https://www.kickstarter.com/projects/enilinx/ticket-refresh-it-new-clip-it-on-carry-your-moment",
+    "isProduct": false,
+    "discountCode": "",
+    "publishedAt": "2026-11-27T11:29:41.551Z"
+  },
+  {
+    "id": "gs-1795778706595-jjulz",
+    "title": "Pebble 2 duo",
+    "description": "\" When it sells out, it's gone for good\"",
+    "category": "tech",
+    "image": "https://repebble.com/cdn/shop/files/Core_2_Duo_34_White.jpg?v=1794924588&width=493",
+    "link": "https://repebble.com/products/pebble-2-duo",
+    "isProduct": true,
+    "discountCode": "",
+    "publishedAt": "2026-11-27T11:25:06.595Z"
+  },
+  {
     "id": "gs-1795699795216-x1wcg",
     "title": "EP/BC–1 professional CD player",
     "description": "Snap it onto the K.O.–AMP 35 for a compact playback system",
