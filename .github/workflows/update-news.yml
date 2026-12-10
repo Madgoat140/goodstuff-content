@@ -28,6 +28,7 @@ jobs:
         run: pip install feedparser
 
       - name: Update news
+        shell: python
         env:
           ENABLE_VERGE: ${{ vars.ENABLE_VERGE }}
           ENABLE_EURONEWS: ${{ vars.ENABLE_EURONEWS }}
