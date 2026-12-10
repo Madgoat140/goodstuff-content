@@ -1,5 +1,49 @@
 [
   {
+    "id": "gs-1796909954283-1ax2k",
+    "title": "Light Phone 3",
+    "description": "Built to reduce digital distractions",
+    "category": "tech",
+    "image": "https://images-v2.thelightphone.com/73X8ObckXtL9e8mDcoICfZ/cf61b213fc1455f26e84142b5252f38f/LightPhoneIII.Floatpng.png?w=1300&fm=webp&q=85",
+    "link": "https://www.thelightphone.com/lightiii",
+    "isProduct": true,
+    "discountCode": "",
+    "publishedAt": "2026-12-10T13:39:14.284Z"
+  },
+  {
+    "id": "gs-1796909809778-1ui41",
+    "title": "Index 01",
+    "description": "External memory for your brain",
+    "category": "tech",
+    "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2025/12/index01-matte-black-hero.png?&fit=crop&w=1600&h=900",
+    "link": "https://repebble.com/index",
+    "isProduct": false,
+    "discountCode": "",
+    "publishedAt": "2026-12-10T13:36:49.778Z"
+  },
+  {
+    "id": "gs-1795783085838-5ugk1",
+    "title": "Portable CD Cover Player",
+    "description": "Display your favorite albums",
+    "category": "tech",
+    "image": "https://shop.yankodesign.com/cdn/shop/files/portable_CD_cover_player_18_720x.jpg?v=1702813396",
+    "link": "https://shop.yankodesign.com/collections/the-tiny-homes-collection/products/portable-cd-cover-player?_pos=5&_sid=67c260cea&_ss=r",
+    "isProduct": false,
+    "discountCode": "",
+    "publishedAt": "2026-11-27T12:38:05.838Z"
+  },
+  {
+    "id": "gs-1795782389161-ivm3u",
+    "title": "TinyPod",
+    "description": "A iPod-inspired case that turns an Apple Watch into a minimalist phone",
+    "category": "design",
+    "image": "https://framerusercontent.com/images/oh1wvMI0DoXKv5lMnCs0GdZPxK4.png?scale-down-to=1024&width=2777&height=2016",
+    "link": "https://thetinypod.com/?srsltid=AY6E9634oFeYpcTuE4uMd14c0wF8XPzFT48Cmm5QMpvUDIZlEHudT6V1",
+    "isProduct": true,
+    "discountCode": "",
+    "publishedAt": "2026-11-27T12:26:29.161Z"
+  },
+  {
     "id": "gs-1795780032496-l8hl8",
     "title": "Atonemo NTS Radio Player ROW",
     "description": "A lossless quality audio streamer with curated music from NTS Radio built in",
