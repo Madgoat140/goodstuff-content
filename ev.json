@@ -36,5 +36,24 @@
     "image": "https://ev-database.org/img/auto/Tesla_Model_Y_Standard_2026/Tesla_Model_Y_Standard_2026-05.jpg",
     "link": "https://www.tesla.com/ro_RO/modely",
     "notes": ""
+  },
+  {
+    "id": "ev-1796997385982",
+    "type": "BEV",
+    "manufacturer": "Nissan",
+    "model": "Leaf Standard Range",
+    "year": "2026",
+    "drivetrain": "FWD",
+    "battery": "52",
+    "range": "325",
+    "power": "177",
+    "acceleration": "8.3",
+    "charging": "105",
+    "chargeTime": "30",
+    "topSpeed": "160",
+    "price": "35950",
+    "image": "https://ev-database.org/img/auto/Nissan_LEAF_2026/Nissan_LEAF_2026-04.jpg",
+    "link": "https://www.nissan.de/cf/fahrzeuge/neuwagen/leaf",
+    "notes": ""
   }
 ]
