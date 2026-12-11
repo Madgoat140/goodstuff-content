@@ -17,5 +17,24 @@
     "image": "https://ev-database.org/img/auto/Renault_5_ETech/Renault_5_ETech-01.jpg",
     "link": "https://www.renault.de/elektromodelle/r5-e-tech-elektrisch-my26.html",
     "notes": ""
+  },
+  {
+    "id": "ev-1796996390890",
+    "type": "BEV",
+    "manufacturer": "Tesla",
+    "model": "Model Y Juniper",
+    "year": "2026",
+    "drivetrain": "RWD",
+    "battery": "60",
+    "range": "525",
+    "power": "309",
+    "acceleration": "7.2",
+    "charging": "175",
+    "chargeTime": "24",
+    "topSpeed": "201",
+    "price": "40990",
+    "image": "https://ev-database.org/img/auto/Tesla_Model_Y_Standard_2026/Tesla_Model_Y_Standard_2026-05.jpg",
+    "link": "https://www.tesla.com/ro_RO/modely",
+    "notes": ""
   }
 ]
