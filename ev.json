@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "id": "ev-1796995697800",
+    "type": "BEV",
+    "manufacturer": "Renault",
+    "model": "5 E-Tech",
+    "year": "2024",
+    "drivetrain": "FWD",
+    "battery": "52",
+    "range": "335",
+    "power": "150",
+    "acceleration": "8",
+    "charging": "100",
+    "chargeTime": "31",
+    "topSpeed": "150",
+    "price": "32900",
+    "image": "https://ev-database.org/img/auto/Renault_5_ETech/Renault_5_ETech-01.jpg",
+    "link": "https://www.renault.de/elektromodelle/r5-e-tech-elektrisch-my26.html",
+    "notes": ""
+  }
+]
